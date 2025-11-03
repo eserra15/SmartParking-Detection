@@ -1,0 +1,131 @@
+{
+  "simulation_id": "sim_02",
+  "plazas_estaticas": [
+    {
+      "label": "space_A02",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_A03",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_A09",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_A10",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_B04",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_B05",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_B06",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_C05",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_C10",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_D01",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_D02",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_D05",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_D08",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_D09",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_E02",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_E08",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_F01",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_F02",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_F09",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_F10",
+      "estado": 1,
+      "vehiculo": null
+    }
+  ],
+  "steps": [
+    {
+      "step": "step00",
+      "desc": "Añadir taxi en space_A05",
+      "plazas": [
+        {
+          "label": "space_A05",
+          "estado": 2,
+          "vehiculo": "pmr",
+          "mal_reason": "tipo_incorrecto"
+        }
+      ]
+    },
+    {
+      "step": "step01",
+      "desc": "Retirar vehiculo en space_A05",
+      "plazas": [
+        {
+          "label": "space_A05",
+          "estado": 0,
+          "vehiculo": "pmr",
+          "mal_reason": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "codes": {
+    "turismo": 1,
+    "taxi": 2,
+    "pmr": 3,
+    "moto": 4
+  },
+  "blueprints": {
+    "turismo": [
+      "vehicle.lincoln.mkz_2020",
+      "vehicle.toyota.prius",
+      "vehicle.audi.tt",
+      "vehicle.bmw.grandtourer",
+      "vehicle.chevrolet.impala",
+      "vehicle.nissan.micra",
+      "vehicle.seat.leon",
+      "vehicle.mercedes.coupe"
+    ],
+    "taxi": [
+      "vehicle.ford.crown"
+    ],
+    "pmr": [
+      "vehicle.volkswagen.t2_2021",
+      "vehicle.mercedes.sprinter"
+    ],
+    "moto": [
+      "vehicle.kawasaki.ninja",
+      "vehicle.vespa.zx125",
+      "vehicle.harley-davidson.low_rider"
+    ]
+  },
+  "selection": {
+    "mode": "first",
+    "random_seed": 100451094
+  }
+}
+

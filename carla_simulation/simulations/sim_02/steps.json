@@ -1,0 +1,7 @@
+{
+  "simulation_id": "sim_02",
+  "steps": [
+    {"step": "step00", "action": {"type": "add", "space": "space_A05", "vehiculo": "taxi"}},
+    {"step": "step01", "action": {"type": "remove", "space": "space_A05"}}
+  ]
+}

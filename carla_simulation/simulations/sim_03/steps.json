@@ -1,0 +1,15 @@
+{
+  "simulation_id": "sim_03",
+  "steps": [
+    {"step": "step00", "action": { "type": "add", "space": "space_E05", "vehiculo": "taxi", "invade": true, "invade_dir": "right" }},
+    {"step": "step01", "action": { "type": "remove", "space": "space_E05" }},
+    {"step": "step02", "action": { "type": "add", "space": "space_E05", "vehiculo": "taxi", "invade": true, "invade_dir": "left" }},
+    {"step": "step03", "action": { "type": "remove", "space": "space_E05" }},
+    {"step": "step04", "action": { "type": "add", "space": "space_F05", "vehiculo": "taxi", "invade": true, "invade_dir": "right" }},
+    {"step": "step05", "action": { "type": "remove", "space": "space_F05" }},
+    {"step": "step06", "action": { "type": "add", "space": "space_F05", "vehiculo": "taxi", "invade": true, "invade_dir": "left" }},
+    {"step": "step07", "action": { "type": "remove", "space": "space_F05" }}
+  ]
+}
+
+

@@ -1,0 +1,32 @@
+fusion:
+  primary_conf: 0.80
+  strong_mal: 0.85
+  tie_eps: 0.03
+  mal_margin: 0.05
+
+geom:
+  iou_match_space: 0.25
+  iou_invade_main: 0.25
+  iou_invade_neighbor: 0.15
+
+overlay:
+  alpha: 0.35
+  line_thickness: 2
+  font_scale: 0.6
+  colors:
+    libre:        [0, 200, 0]
+    ocupada_ok:   [0, 0, 255]
+    ocupada_mal:  [0, 255, 255]
+    box:          [255, 255, 255]
+    text:         [20, 20, 20]
+
+carla:
+  host: "127.0.0.1"
+  port: 2000
+  synchronous_mode: true
+  fixed_delta_seconds: 0.05
+  weather_preset: "ClearNoon"
+
+logging:
+  level: "INFO"
+  file: "sim_log.txt"

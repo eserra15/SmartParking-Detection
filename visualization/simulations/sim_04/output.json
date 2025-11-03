@@ -1,0 +1,347 @@
+{
+  "simulation_id": "sim_04",
+  "plazas_estaticas": [
+    {
+      "label": "space_A02",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_A03",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_A09",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_A10",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_B04",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_B05",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_B06",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_C05",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_C10",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_D01",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_D02",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_D05",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_D08",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_D09",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_E02",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_E08",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_F01",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_F02",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_F09",
+      "estado": 1,
+      "vehiculo": null
+    },
+    {
+      "label": "space_F10",
+      "estado": 1,
+      "vehiculo": null
+    }
+  ],
+  "steps": [
+    {
+      "step": "step00",
+      "desc": "Añadir taxi en space_E05",
+      "plazas": [
+        {
+          "label": "space_E05",
+          "estado": 2,
+          "vehiculo": "taxi",
+          "mal_reason": "invade"
+        },
+        {
+          "label": "space_E06",
+          "estado": 2,
+          "vehiculo": "turismo",
+          "mal_reason": "space_E05"
+        },
+        {
+          "label": "space_F05",
+          "estado": 2,
+          "vehiculo": "taxi",
+          "mal_reason": "space_E05"
+        },
+        {
+          "label": "space_F06",
+          "estado": 2,
+          "vehiculo": "turismo",
+          "mal_reason": "space_E05"
+        }
+      ]
+    },
+    {
+      "step": "step01",
+      "desc": "Retirar vehiculo en space_E05",
+      "plazas": [
+        {
+          "label": "space_E05",
+          "estado": 0,
+          "vehiculo": "taxi",
+          "mal_reason": null
+        },
+        {
+          "label": "space_E06",
+          "estado": 0,
+          "vehiculo": "turismo",
+          "mal_reason": null
+        },
+        {
+          "label": "space_F05",
+          "estado": 0,
+          "vehiculo": "taxi",
+          "mal_reason": null
+        },
+        {
+          "label": "space_F06",
+          "estado": 0,
+          "vehiculo": "turismo",
+          "mal_reason": null
+        }
+      ]
+    },
+    {
+      "step": "step02",
+      "desc": "Añadir taxi en space_E05",
+      "plazas": [
+        {
+          "label": "space_E04",
+          "estado": 2,
+          "vehiculo": "turismo",
+          "mal_reason": "space_E05"
+        },
+        {
+          "label": "space_E05",
+          "estado": 2,
+          "vehiculo": "taxi",
+          "mal_reason": "invade"
+        },
+        {
+          "label": "space_F04",
+          "estado": 2,
+          "vehiculo": "turismo",
+          "mal_reason": "space_E05"
+        },
+        {
+          "label": "space_F05",
+          "estado": 2,
+          "vehiculo": "taxi",
+          "mal_reason": "space_E05"
+        }
+      ]
+    },
+    {
+      "step": "step03",
+      "desc": "Retirar vehiculo en space_E05",
+      "plazas": [
+        {
+          "label": "space_E05",
+          "estado": 0,
+          "vehiculo": "taxi",
+          "mal_reason": null
+        },
+        {
+          "label": "space_E04",
+          "estado": 0,
+          "vehiculo": "turismo",
+          "mal_reason": null
+        },
+        {
+          "label": "space_F04",
+          "estado": 0,
+          "vehiculo": "turismo",
+          "mal_reason": null
+        },
+        {
+          "label": "space_F05",
+          "estado": 0,
+          "vehiculo": "taxi",
+          "mal_reason": null
+        }
+      ]
+    },
+    {
+      "step": "step04",
+      "desc": "Añadir taxi en space_F05",
+      "plazas": [
+        {
+          "label": "space_E04",
+          "estado": 2,
+          "vehiculo": "turismo",
+          "mal_reason": "space_F05"
+        },
+        {
+          "label": "space_E05",
+          "estado": 2,
+          "vehiculo": "taxi",
+          "mal_reason": "space_F05"
+        },
+        {
+          "label": "space_F04",
+          "estado": 2,
+          "vehiculo": "turismo",
+          "mal_reason": "space_F05"
+        },
+        {
+          "label": "space_F05",
+          "estado": 2,
+          "vehiculo": "taxi",
+          "mal_reason": "invade"
+        }
+      ]
+    },
+    {
+      "step": "step05",
+      "desc": "Retirar vehiculo en space_F05",
+      "plazas": [
+        {
+          "label": "space_F05",
+          "estado": 0,
+          "vehiculo": "taxi",
+          "mal_reason": null
+        },
+        {
+          "label": "space_E04",
+          "estado": 0,
+          "vehiculo": "turismo",
+          "mal_reason": null
+        },
+        {
+          "label": "space_E05",
+          "estado": 0,
+          "vehiculo": "taxi",
+          "mal_reason": null
+        },
+        {
+          "label": "space_F04",
+          "estado": 0,
+          "vehiculo": "turismo",
+          "mal_reason": null
+        }
+      ]
+    },
+    {
+      "step": "step06",
+      "desc": "Añadir taxi en space_F05",
+      "plazas": [
+        {
+          "label": "space_E05",
+          "estado": 2,
+          "vehiculo": "taxi",
+          "mal_reason": "space_F05"
+        },
+        {
+          "label": "space_E06",
+          "estado": 2,
+          "vehiculo": "turismo",
+          "mal_reason": "space_F05"
+        },
+        {
+          "label": "space_F05",
+          "estado": 2,
+          "vehiculo": "taxi",
+          "mal_reason": "invade"
+        },
+        {
+          "label": "space_F06",
+          "estado": 2,
+          "vehiculo": "turismo",
+          "mal_reason": "space_F05"
+        }
+      ]
+    },
+    {
+      "step": "step07",
+      "desc": "Retirar vehiculo en space_F05",
+      "plazas": [
+        {
+          "label": "space_F05",
+          "estado": 0,
+          "vehiculo": "taxi",
+          "mal_reason": null
+        },
+        {
+          "label": "space_E05",
+          "estado": 0,
+          "vehiculo": "taxi",
+          "mal_reason": null
+        },
+        {
+          "label": "space_E06",
+          "estado": 0,
+          "vehiculo": "turismo",
+          "mal_reason": null
+        },
+        {
+          "label": "space_F06",
+          "estado": 0,
+          "vehiculo": "turismo",
+          "mal_reason": null
+        }
+      ]
+    }
+  ]
+}

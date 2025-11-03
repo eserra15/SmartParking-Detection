@@ -1,0 +1,14 @@
+detector:
+  backend: "yolov11"
+  weights: "configs/detector.pt"
+  device: "auto"
+  img_size: 640
+  conf_thresh: 0.25
+  iou_nms: 0.45
+  labels:
+    0: empty
+    1: occupied
+    2: invade
+
+postprocess:
+  iou_match_space: 0.25
